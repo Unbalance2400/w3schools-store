@@ -12,7 +12,7 @@ Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 
 <!-- Jede Person schreibt unter ihren Vornamen 1–2 Sätze: Was will ich in der Projektarbeit lernen oder erreichen? -->
 
-### Milena Burgener (Mile20Bu!)
+### Milena Burgener (Mile20Bu)
 
 ### Noa Jozipovic (noajozi187)
 
